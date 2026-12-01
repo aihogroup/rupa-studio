@@ -1,6 +1,6 @@
 # Rupa Studio — Katalog Desain Website
 
-Platform katalog portofolio berisi **8 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
+Platform katalog portofolio berisi **15 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
 
 | # | Konsep | Sektor | Brand demo | Route |
 |---|---|---|---|---|
@@ -12,6 +12,13 @@ Platform katalog portofolio berisi **8 website demo yang berfungsi penuh**, masi
 | 6 | Skeuomorphism Modern | Kerajinan Tangan | Tangan Nusa | `/showcase/skeuomorphism-tangan-nusa` |
 | 7 | Dark Mode & OLED | Tambang Komoditas | Merapi Mineral | `/showcase/oled-merapi-mineral` |
 | 8 | Adaptive & Generative UI | Manufaktur | Forja Industri | `/showcase/adaptive-forja-industri` |
+| 9 | Claymorphism | Kecantikan | Embun Skin | `/showcase/claymorphism-embun-skin` |
+| 10 | Swiss Style (International Typographic) | Hukum & Konsultan | Adiwangsa & Rekan | `/showcase/swiss-adiwangsa-rekan` |
+| 11 | Y2K Retro-Futurism | Fashion | Kilau Kolektif | `/showcase/y2k-kilau-kolektif` |
+| 12 | Editorial / Magazine Layout | Properti | Griya Lamtoro | `/showcase/editorial-griya-lamtoro` |
+| 13 | Organic & Biophilic Design | Pertanian | Tani Lestari | `/showcase/organic-tani-lestari` |
+| 14 | Spatial UI (3D Depth) | Otomotif | Volta Motor | `/showcase/spatial-volta-motor` |
+| 15 | Kinetic Typography | Pariwisata | Jelajah Timur | `/showcase/kinetic-jelajah-timur` |
 
 Semua brand adalah fiktif. Foto dari [Pexels](https://www.pexels.com/license/) (bebas untuk penggunaan komersial) — daftar lengkap di `public/images/CREDITS.md`.
 
@@ -61,6 +68,7 @@ supabase/                 migrations & seed
 1. Buat folder `src/features/showcases/<slug>/index.tsx` (+ `styles.module.css`).
 2. Daftarkan di `registry.ts`.
 3. Tambahkan entri di `data/projects.ts`, lalu `node scripts/generate-seed.ts` dan jalankan seed.
+4. Jika sektornya baru, tambahkan ke `SectorId` (`catalog/types.ts`) dan buat migrasi yang memperbarui constraint `projects_sector_check`.
 
 ### Gambar
 

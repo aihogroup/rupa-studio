@@ -15,14 +15,14 @@ export const id = {
     eyebrow: "Portofolio Desain Web",
     title: "Pilih gaya website Anda, kami wujudkan untuk bisnis Anda.",
     lead:
-      "Delapan konsep desain modern, masing-masing diterapkan pada sektor bisnis berbeda. Buka demonya, rasakan interaksinya, lalu pesan versi Anda sendiri.",
+      "Lima belas konsep desain modern, masing-masing diterapkan pada sektor bisnis berbeda. Buka demonya, rasakan interaksinya, lalu pesan versi Anda sendiri.",
     ctaPrimary: "Jelajahi Katalog",
     ctaSecondary: "Konsultasi Gratis",
-    stats: [
-      { value: "8", label: "Konsep desain" },
-      { value: "8", label: "Sektor bisnis" },
-      { value: "100%", label: "Responsif & aksesibel" },
-    ],
+    statLabels: {
+      concepts: "Konsep desain",
+      sectors: "Sektor bisnis",
+      quality: "Responsif & aksesibel",
+    },
   },
   catalog: {
     title: "Katalog Desain",

@@ -14,7 +14,11 @@ export default async function CatalogPage() {
 
   return (
     <>
-      <Hero covers={projects.slice(0, 4).map((p) => ({ src: p.cover, alt: p.coverAlt }))} />
+      <Hero
+        covers={projects.slice(0, 4).map((p) => ({ src: p.cover, alt: p.coverAlt }))}
+        concepts={projects.length}
+        sectors={sectors.length}
+      />
 
       <section id="katalog" aria-labelledby="katalog-title" className="container-page scroll-mt-24 pt-16">
         <header className="mb-8 max-w-2xl">
@@ -35,8 +39,13 @@ export default async function CatalogPage() {
   );
 }
 
-function Hero({ covers }: { covers: { src: string; alt: string }[] }) {
+function Hero({ covers, concepts, sectors }: { covers: { src: string; alt: string }[]; concepts: number; sectors: number }) {
   const h = dict.hero;
+  const stats = [
+    { value: String(concepts), label: h.statLabels.concepts },
+    { value: String(sectors), label: h.statLabels.sectors },
+    { value: "100%", label: h.statLabels.quality },
+  ];
   return (
     <section aria-labelledby="hero-title" className="relative overflow-hidden">
       {/* decorative gradient field */}
@@ -62,7 +71,7 @@ function Hero({ covers }: { covers: { src: string; alt: string }[] }) {
             </ButtonLink>
           </div>
           <dl className="mt-4 grid max-w-lg grid-cols-3 gap-4 border-t border-line pt-6">
-            {h.stats.map((s) => (
+            {stats.map((s) => (
               <div key={s.label}>
                 <dt className="text-fluid-xs text-muted">{s.label}</dt>
                 <dd className="font-display text-fluid-2xl font-semibold">{s.value}</dd>

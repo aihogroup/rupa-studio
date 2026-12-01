@@ -6,7 +6,14 @@ export type SectorId =
   | "pendidikan"
   | "kerajinan"
   | "tambang"
-  | "manufaktur";
+  | "manufaktur"
+  | "kecantikan"
+  | "hukum"
+  | "fashion"
+  | "properti"
+  | "pertanian"
+  | "otomotif"
+  | "pariwisata";
 
 export interface Project {
   /** URL slug — must match a key in the showcase registry. */

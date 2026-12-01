@@ -16,6 +16,13 @@ export const showcaseLoaders = {
   "skeuomorphism-tangan-nusa": () => import("./skeuomorphism-tangan-nusa"),
   "oled-merapi-mineral": () => import("./oled-merapi-mineral"),
   "adaptive-forja-industri": () => import("./adaptive-forja-industri"),
+  "claymorphism-embun-skin": () => import("./claymorphism-embun-skin"),
+  "swiss-adiwangsa-rekan": () => import("./swiss-adiwangsa-rekan"),
+  "y2k-kilau-kolektif": () => import("./y2k-kilau-kolektif"),
+  "editorial-griya-lamtoro": () => import("./editorial-griya-lamtoro"),
+  "organic-tani-lestari": () => import("./organic-tani-lestari"),
+  "spatial-volta-motor": () => import("./spatial-volta-motor"),
+  "kinetic-jelajah-timur": () => import("./kinetic-jelajah-timur"),
 } satisfies Record<string, () => Promise<ShowcaseModule>>;
 
 export type ShowcaseSlug = keyof typeof showcaseLoaders;

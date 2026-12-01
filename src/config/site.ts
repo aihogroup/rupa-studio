@@ -6,7 +6,7 @@ export const siteConfig = {
   name: process.env.NEXT_PUBLIC_STUDIO_NAME ?? "Rupa Studio",
   tagline: "Katalog desain website & landing page",
   description:
-    "Jelajahi 8 konsep desain website modern untuk 8 sektor bisnis — dari Neumorphism hingga Generative UI. Pilih gaya favorit Anda dan kami bangun versi untuk bisnis Anda.",
+    "Jelajahi 15 konsep desain website modern untuk 15 sektor bisnis — dari Neumorphism hingga Kinetic Typography. Pilih gaya favorit Anda dan kami bangun versi untuk bisnis Anda.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "id-ID",
   lang: "id",
