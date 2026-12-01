@@ -1,6 +1,6 @@
 # Rupa Studio — Katalog Desain Website
 
-Platform katalog portofolio berisi **15 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
+Platform katalog portofolio berisi **20 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
 
 | # | Konsep | Sektor | Brand demo | Route |
 |---|---|---|---|---|
@@ -19,6 +19,11 @@ Platform katalog portofolio berisi **15 website demo yang berfungsi penuh**, mas
 | 13 | Organic & Biophilic Design | Pertanian | Tani Lestari | `/showcase/organic-tani-lestari` |
 | 14 | Spatial UI (3D Depth) | Otomotif | Volta Motor | `/showcase/spatial-volta-motor` |
 | 15 | Kinetic Typography | Pariwisata | Jelajah Timur | `/showcase/kinetic-jelajah-timur` |
+| 16 | Material 3 Expressive | Logistik | Kirim Kilat | `/showcase/material-kirim-kilat` |
+| 17 | Japandi / Wabi-Sabi | Perhotelan | Rumah Teduh | `/showcase/japandi-rumah-teduh` |
+| 18 | Cyberpunk / Synthwave Neon | Gaming & Esports | Nusa Arena | `/showcase/cyberpunk-nusa-arena` |
+| 19 | Art Deco | Event & Pernikahan | Gala Sentosa | `/showcase/artdeco-gala-sentosa` |
+| 20 | Memphis Design | Olahraga & Kebugaran | Gerak Ceria | `/showcase/memphis-gerak-ceria` |
 
 Semua brand adalah fiktif. Foto dari [Pexels](https://www.pexels.com/license/) (bebas untuk penggunaan komersial) — daftar lengkap di `public/images/CREDITS.md`.
 

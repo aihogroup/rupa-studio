@@ -13,7 +13,12 @@ export type SectorId =
   | "properti"
   | "pertanian"
   | "otomotif"
-  | "pariwisata";
+  | "pariwisata"
+  | "logistik"
+  | "perhotelan"
+  | "gaming"
+  | "event"
+  | "olahraga";
 
 export interface Project {
   /** URL slug — must match a key in the showcase registry. */

@@ -23,6 +23,11 @@ export const showcaseLoaders = {
   "organic-tani-lestari": () => import("./organic-tani-lestari"),
   "spatial-volta-motor": () => import("./spatial-volta-motor"),
   "kinetic-jelajah-timur": () => import("./kinetic-jelajah-timur"),
+  "material-kirim-kilat": () => import("./material-kirim-kilat"),
+  "japandi-rumah-teduh": () => import("./japandi-rumah-teduh"),
+  "cyberpunk-nusa-arena": () => import("./cyberpunk-nusa-arena"),
+  "artdeco-gala-sentosa": () => import("./artdeco-gala-sentosa"),
+  "memphis-gerak-ceria": () => import("./memphis-gerak-ceria"),
 } satisfies Record<string, () => Promise<ShowcaseModule>>;
 
 export type ShowcaseSlug = keyof typeof showcaseLoaders;
