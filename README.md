@@ -1,6 +1,6 @@
 # Rupa Studio — Katalog Desain Website
 
-Platform katalog portofolio berisi **20 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
+Platform katalog portofolio berisi **25 website demo yang berfungsi penuh**, masing-masing dengan konsep desain dan sektor bisnis berbeda. Calon klien bisa menjelajah, mencoba demo, lalu memesan desain serupa lewat formulir yang tersimpan di Supabase.
 
 | # | Konsep | Sektor | Brand demo | Route |
 |---|---|---|---|---|
@@ -24,6 +24,11 @@ Platform katalog portofolio berisi **20 website demo yang berfungsi penuh**, mas
 | 18 | Cyberpunk / Synthwave Neon | Gaming & Esports | Nusa Arena | `/showcase/cyberpunk-nusa-arena` |
 | 19 | Art Deco | Event & Pernikahan | Gala Sentosa | `/showcase/artdeco-gala-sentosa` |
 | 20 | Memphis Design | Olahraga & Kebugaran | Gerak Ceria | `/showcase/memphis-gerak-ceria` |
+| 21 | Retro 70s Groovy | Musik & Hiburan | Piringan Senja | `/showcase/groovy-piringan-senja` |
+| 22 | Aurora / Mesh Gradient | Energi Terbarukan | Surya Lintas | `/showcase/aurora-surya-lintas` |
+| 23 | Isometric 3D Illustration | Konstruksi | Bangun Kokoh | `/showcase/isometric-bangun-kokoh` |
+| 24 | Monochrome Minimalism | Agensi Kreatif | Lensa Hitam | `/showcase/mono-lensa-hitam` |
+| 25 | Hand-drawn Doodle | Hewan Peliharaan | Sahabat Bulu | `/showcase/doodle-sahabat-bulu` |
 
 Semua brand adalah fiktif. Foto dari [Pexels](https://www.pexels.com/license/) (bebas untuk penggunaan komersial) — daftar lengkap di `public/images/CREDITS.md`.
 

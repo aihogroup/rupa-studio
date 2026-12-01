@@ -15,7 +15,7 @@ export const id = {
     eyebrow: "Portofolio Desain Web",
     title: "Pilih gaya website Anda, kami wujudkan untuk bisnis Anda.",
     lead:
-      "Dua puluh konsep desain modern, masing-masing diterapkan pada sektor bisnis berbeda. Buka demonya, rasakan interaksinya, lalu pesan versi Anda sendiri.",
+      "Dua puluh lima konsep desain modern, masing-masing diterapkan pada sektor bisnis berbeda. Buka demonya, rasakan interaksinya, lalu pesan versi Anda sendiri.",
     ctaPrimary: "Jelajahi Katalog",
     ctaSecondary: "Konsultasi Gratis",
     statLabels: {

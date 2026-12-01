@@ -18,7 +18,12 @@ export type SectorId =
   | "perhotelan"
   | "gaming"
   | "event"
-  | "olahraga";
+  | "olahraga"
+  | "musik"
+  | "energi"
+  | "konstruksi"
+  | "kreatif"
+  | "hewan";
 
 export interface Project {
   /** URL slug — must match a key in the showcase registry. */
