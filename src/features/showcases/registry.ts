@@ -1,0 +1,27 @@
+import type { ComponentType } from "react";
+
+type ShowcaseModule = { default: ComponentType };
+
+/**
+ * Showcase registry. Each entry is lazily imported so every demo site is its
+ * own code-split chunk (fonts and CSS load only on that route).
+ * To add a design: create a folder in this directory and register it here.
+ */
+export const showcaseLoaders = {
+  "neumorphism-klinik-seroja": () => import("./neumorphism-klinik-seroja"),
+  "glassmorphism-lumina-finance": () => import("./glassmorphism-lumina-finance"),
+  "bento-orbit-labs": () => import("./bento-orbit-labs"),
+  "neobrutalism-bakar-bareng": () => import("./neobrutalism-bakar-bareng"),
+  "minimalism-ruang-tumbuh": () => import("./minimalism-ruang-tumbuh"),
+  "skeuomorphism-tangan-nusa": () => import("./skeuomorphism-tangan-nusa"),
+  "oled-merapi-mineral": () => import("./oled-merapi-mineral"),
+  "adaptive-forja-industri": () => import("./adaptive-forja-industri"),
+} satisfies Record<string, () => Promise<ShowcaseModule>>;
+
+export type ShowcaseSlug = keyof typeof showcaseLoaders;
+
+export const showcaseSlugs = Object.keys(showcaseLoaders) as ShowcaseSlug[];
+
+export function hasShowcase(slug: string): slug is ShowcaseSlug {
+  return Object.hasOwn(showcaseLoaders, slug);
+}
